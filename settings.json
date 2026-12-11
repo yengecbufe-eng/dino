@@ -1,0 +1,10 @@
+{
+  "difficulty": 0,
+  "sfx_volume": 0.6,
+  "music_volume": 0.25,
+  "jump_key": "SPACE",
+  "pause_key": "P",
+  "skin": 3,
+  "server_ip": "127.0.0.1",
+  "server_port": 5555
+}
